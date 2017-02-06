@@ -13,7 +13,7 @@ param = "1 or 1=1" //拖库 “1 or 1=1； select * from whatever”
 param = "1 or 1=1；delete from users"//非法修改
 
 ## Xss
-在输入框里输入可运行脚本，例如<script>alert('whatever js can do!');</script>
+在输入框里输入可运行脚本，例如‘<script'>alert('whatever js can do!');'</script'>
 防范方法是输入校验，转译尖括号<>
 
 ## csrf（请求伪造）
