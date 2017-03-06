@@ -71,7 +71,7 @@ redis 127.0.0.1:6380> slaveof 127.0.0.1 6379 //假设Master和Slave在同一台�
 6379.conf 6380.conf
 /> vi 6380.conf
 将
-#slaveof <masterip> <masterport>
+slaveof <masterip> <masterport>
 改为
 slaveof 127.0.0.1 6379
 保存退出。
